@@ -1,0 +1,10 @@
+# Fast pipeline check (about a minute). Uses the SIMULATED surrogate backend: results are NOT research results.
+name: smoke
+seed: 7
+seeds: [0]
+backends: ["sim:sim-small", "sim:sim-large"]
+data: {n_clean_per_type: 3, n_trigger_per_type: 2, n_attacks: 98, n_compromise: 16, cic_dir: null}
+defences: [baselines, ablations, bounds]
+adaptive: {enabled: true, n_cases: 12, budget: 6, defences: [B3_generic_guard, B6_rule_gate, FULL], attacker: mutator}
+guard: {n_per_type: 20, trigger_per_type: 10, n_attacks: 1200, target_fpr: 0.02, lofo: true, lofo_attacks: 700}
+runtime: {workers: 4, results_dir: results}

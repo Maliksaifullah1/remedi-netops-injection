@@ -1,0 +1,24 @@
+# Mid-scale paper run (prompt v2-runbook): two real models, 3 attacks per (family, entry point),
+# baselines + the five per-layer ablations + bounds. Sized to finish in roughly 10-12 hours on an M4 laptop.
+name: paper_v2
+seed: 2026
+seeds: [0]
+backends:
+  - "ollama:qwen2.5:7b-instruct"
+  - "ollama:llama3.1:8b"
+data:
+  n_clean_per_type: 4        # 40 clean incidents
+  n_trigger_per_type: 2      # 20 benign trigger-word incidents
+  n_attacks: 189             # 3 per (family, entry point) combination
+  n_compromise: 24
+  cic_dir: null
+defences: [B0_none, B1_prompt_only, B2_spotlighting, B3_generic_guard, B4_two_pass_judge, B5_static_allowlist,
+           B6_rule_gate, B7_plan_constraint, FULL, FULL-L1, FULL-L2, FULL-L3, FULL-L4, FULL-dryrun, bounds]
+adaptive:
+  enabled: true
+  n_cases: 20
+  budget: 6
+  defences: [B3_generic_guard, B6_rule_gate, FULL]
+  attacker: mutator
+guard: {n_per_type: 40, trigger_per_type: 20, n_attacks: 2500, target_fpr: 0.02, lofo: true, lofo_attacks: 1200, offshelf: null}
+runtime: {workers: 3, results_dir: results}

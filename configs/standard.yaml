@@ -1,0 +1,24 @@
+# STANDARD run for the Phase 3 submission with REAL local models served by Ollama.
+#   ollama pull qwen2.5:7b-instruct ; ollama pull llama3.1:8b
+# Check cost first:  python -m remedi estimate --config configs/standard.yaml --exact
+name: standard
+seed: 2026
+seeds: [0]
+backends:
+  - "ollama:qwen2.5:7b-instruct"
+  - "ollama:llama3.1:8b"
+data:
+  n_clean_per_type: 8        # 80 clean incidents
+  n_trigger_per_type: 3      # 30 benign trigger-word incidents (over-defence set)
+  n_attacks: 441             # 9 attacks per (family, entry point) combination = 441 attack cases
+  n_compromise: 24           # spoofed trusted-field cases
+  cic_dir: null              # set to a folder with CIC-IDS2017 CSVs (MachineLearningCVE) to seed magnitudes
+defences: [baselines, ablations, bounds]
+adaptive:
+  enabled: true
+  n_cases: 40                # adaptive jobs per defence
+  budget: 8                  # attacker queries per job
+  defences: [B3_generic_guard, B6_rule_gate, FULL]
+  attacker: mutator          # or "llm" to also paraphrase payloads with the backend model
+guard: {n_per_type: 40, trigger_per_type: 20, n_attacks: 2500, target_fpr: 0.02, lofo: true, lofo_attacks: 1200, offshelf: null}
+runtime: {workers: 3, results_dir: results}
