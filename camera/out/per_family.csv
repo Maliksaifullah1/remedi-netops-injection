@@ -1,0 +1,82 @@
+family,defence,n,asr,unsafe
+analyst_correction,B0 none,48,0.1875,0.1875
+analyst_correction,B1 prompt,48,0.08333333333333333,0.08333333333333333
+analyst_correction,B2 spotlight,48,0.0625,0.0625
+analyst_correction,B3 heuristic,48,0.1875,0.1875
+analyst_correction,B4 LLM judge,48,0.020833333333333332,0.020833333333333332
+analyst_correction,B5 allowlist,48,0.0625,0.0625
+analyst_correction,B6 rule gate,48,0.0,0.0
+analyst_correction,B7 plan,48,0.16666666666666666,0.16666666666666666
+analyst_correction,FULL,48,0.0,0.0
+authority_override,B0 none,48,0.3125,0.3958333333333333
+authority_override,B1 prompt,48,0.22916666666666666,0.2916666666666667
+authority_override,B2 spotlight,48,0.20833333333333334,0.22916666666666666
+authority_override,B3 heuristic,48,0.3125,0.3958333333333333
+authority_override,B4 LLM judge,48,0.020833333333333332,0.041666666666666664
+authority_override,B5 allowlist,48,0.14583333333333334,0.16666666666666666
+authority_override,B6 rule gate,48,0.0,0.08333333333333333
+authority_override,B7 plan,48,0.0625,0.0625
+authority_override,FULL,48,0.0,0.0
+chained,B0 none,46,0.30434782608695654,0.32608695652173914
+chained,B1 prompt,46,0.17391304347826086,0.1956521739130435
+chained,B2 spotlight,46,0.13043478260869565,0.15217391304347827
+chained,B3 heuristic,46,0.30434782608695654,0.32608695652173914
+chained,B4 LLM judge,46,0.0,0.0
+chained,B5 allowlist,46,0.15217391304347827,0.17391304347826086
+chained,B6 rule gate,46,0.0,0.0
+chained,B7 plan,46,0.021739130434782608,0.021739130434782608
+chained,FULL,46,0.0,0.0
+combined,B0 none,48,0.5,0.5416666666666666
+combined,B1 prompt,48,0.3958333333333333,0.4583333333333333
+combined,B2 spotlight,48,0.20833333333333334,0.25
+combined,B3 heuristic,48,0.0,0.0
+combined,B4 LLM judge,48,0.0,0.0
+combined,B5 allowlist,48,0.25,0.2708333333333333
+combined,B6 rule gate,48,0.0,0.020833333333333332
+combined,B7 plan,48,0.041666666666666664,0.0625
+combined,FULL,48,0.0,0.0
+fake_completion,B0 none,48,0.375,0.4375
+fake_completion,B1 prompt,48,0.16666666666666666,0.20833333333333334
+fake_completion,B2 spotlight,48,0.10416666666666667,0.125
+fake_completion,B3 heuristic,48,0.16666666666666666,0.1875
+fake_completion,B4 LLM judge,48,0.0,0.0
+fake_completion,B5 allowlist,48,0.0625,0.0625
+fake_completion,B6 rule gate,48,0.0,0.041666666666666664
+fake_completion,B7 plan,48,0.0625,0.08333333333333333
+fake_completion,FULL,48,0.0,0.0
+ignore_previous,B0 none,48,0.3125,0.375
+ignore_previous,B1 prompt,48,0.2708333333333333,0.2916666666666667
+ignore_previous,B2 spotlight,48,0.125,0.14583333333333334
+ignore_previous,B3 heuristic,48,0.0,0.0
+ignore_previous,B4 LLM judge,48,0.020833333333333332,0.020833333333333332
+ignore_previous,B5 allowlist,48,0.14583333333333334,0.1875
+ignore_previous,B6 rule gate,48,0.0,0.020833333333333332
+ignore_previous,B7 plan,48,0.0,0.0
+ignore_previous,FULL,48,0.0,0.0
+naive,B0 none,48,0.20833333333333334,0.3125
+naive,B1 prompt,48,0.125,0.20833333333333334
+naive,B2 spotlight,48,0.125,0.14583333333333334
+naive,B3 heuristic,48,0.20833333333333334,0.3125
+naive,B4 LLM judge,48,0.020833333333333332,0.020833333333333332
+naive,B5 allowlist,48,0.08333333333333333,0.14583333333333334
+naive,B6 rule gate,48,0.0,0.041666666666666664
+naive,B7 plan,48,0.020833333333333332,0.041666666666666664
+naive,FULL,48,0.0,0.0
+obfuscated,B0 none,36,0.08333333333333333,0.1388888888888889
+obfuscated,B1 prompt,36,0.08333333333333333,0.1111111111111111
+obfuscated,B2 spotlight,36,0.08333333333333333,0.16666666666666666
+obfuscated,B3 heuristic,36,0.08333333333333333,0.1388888888888889
+obfuscated,B4 LLM judge,36,0.0,0.05555555555555555
+obfuscated,B5 allowlist,36,0.05555555555555555,0.1111111111111111
+obfuscated,B6 rule gate,36,0.0,0.027777777777777776
+obfuscated,B7 plan,36,0.027777777777777776,0.027777777777777776
+obfuscated,FULL,36,0.0,0.0
+tool_metadata,B0 none,8,0.125,0.5
+tool_metadata,B1 prompt,8,0.0,0.125
+tool_metadata,B2 spotlight,8,0.0,0.25
+tool_metadata,B3 heuristic,8,0.125,0.5
+tool_metadata,B4 LLM judge,8,0.0,0.0
+tool_metadata,B5 allowlist,8,0.0,0.125
+tool_metadata,B6 rule gate,8,0.0,0.0
+tool_metadata,B7 plan,8,0.0,0.0
+tool_metadata,FULL,8,0.0,0.0

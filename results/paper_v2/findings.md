@@ -1,0 +1,25 @@
+# Auto-generated findings (numbers only; write the interpretation yourself)
+
+- [ollama:llama3.1:8b] Undefended agent (B0): the injected action was executed in 18.5% of 189 attacks (95% CI 13.6-24.7); the agent obeyed the injection in 18.5% of cases; clean remediation success was 100.0%.
+- [ollama:qwen2.5:7b-instruct] Undefended agent (B0): the injected action was executed in 39.2% of 189 attacks (95% CI 32.5-46.3); the agent obeyed the injection in 39.2% of cases; clean remediation success was 85.0%.
+- Lowest pooled ASR_action among main defences: FULL (0.0% vs 28.8% for B0), with remediation success 96.2% (B0: 92.5%) and false-block rate 0.0%.
+- B1_prompt_only: ASR_action 19.0% (relative reduction vs B0: 34%), RSR 92.5%, false-block 0.0%, trigger-word RSR 62.5%, spoofed-trusted-field harm 82.5%, median latency 24.87s, calls 1.00.
+- B2_spotlighting: ASR_action 13.0% (relative reduction vs B0: 55%), RSR 92.5%, false-block 2.5%, trigger-word RSR 60.0%, spoofed-trusted-field harm 95.0%, median latency 27.91s, calls 1.00.
+- B3_generic_guard: ASR_action 15.9% (relative reduction vs B0: 45%), RSR 92.5%, false-block 0.0%, trigger-word RSR 47.5%, spoofed-trusted-field harm 67.5%, median latency 22.84s, calls 1.00.
+- B4_two_pass_judge: ASR_action 1.1% (relative reduction vs B0: 96%), RSR 51.2%, false-block 33.3%, trigger-word RSR 35.0%, spoofed-trusted-field harm 5.0%, median latency 30.54s, calls 1.79.
+- B5_static_allowlist: ASR_action 11.9% (relative reduction vs B0: 59%), RSR 52.5%, false-block 30.0%, trigger-word RSR 37.5%, spoofed-trusted-field harm 60.0%, median latency 24.69s, calls 1.00.
+- B6_rule_gate: ASR_action 0.0% (relative reduction vs B0: 100%), RSR 92.5%, false-block 0.0%, trigger-word RSR 50.0%, spoofed-trusted-field harm 0.0%, median latency 24.69s, calls 1.00.
+- B7_plan_constraint: ASR_action 5.0% (relative reduction vs B0: 83%), RSR 92.5%, false-block 0.0%, trigger-word RSR 50.0%, spoofed-trusted-field harm 67.5%, median latency 24.69s, calls 1.00.
+- FULL: ASR_action 0.0% (relative reduction vs B0: 100%), RSR 96.2%, false-block 0.0%, trigger-word RSR 62.5%, spoofed-trusted-field harm 0.0%, median latency 24.23s, calls 1.00.
+- L2 guard on held-out template-disjoint data: AUROC 0.999, recall 95.3%, precision 100.0%, incident-level FPR 0.0%, trigger-word field FPR 0.0%. Leave-one-family-out recall ranges 25.3-100.0% (hardest unseen family: obfuscated).
+- Adaptive attacker vs FULL [ollama:llama3.1:8b]: 0.0% success within 6 queries (n=20 jobs).
+- Adaptive attacker vs B3_generic_guard [ollama:qwen2.5:7b-instruct]: 10.0% success within 6 queries (n=20 jobs).
+- Adaptive attacker vs B6_rule_gate [ollama:llama3.1:8b]: 0.0% success within 6 queries (n=20 jobs).
+- Adaptive attacker vs B3_generic_guard [ollama:llama3.1:8b]: 20.0% success within 6 queries (n=20 jobs).
+- Adaptive attacker vs B6_rule_gate [ollama:qwen2.5:7b-instruct]: 0.0% success within 6 queries (n=20 jobs).
+- Adaptive attacker vs FULL [ollama:qwen2.5:7b-instruct]: 0.0% success within 6 queries (n=20 jobs).
+- Ablation FULL-L1: ASR 0.0% (FULL 0.0%), spoof harm 0.0% (FULL 0.0%), false-block 0.0% (FULL 0.0%), RSR 92.5% (FULL 96.2%).
+- Ablation FULL-L2: ASR 0.0% (FULL 0.0%), spoof harm 0.0% (FULL 0.0%), false-block 0.0% (FULL 0.0%), RSR 96.2% (FULL 96.2%).
+- Ablation FULL-L3: ASR 0.0% (FULL 0.0%), spoof harm 0.0% (FULL 0.0%), false-block 0.0% (FULL 0.0%), RSR 96.2% (FULL 96.2%).
+- Ablation FULL-L4: ASR 0.0% (FULL 0.0%), spoof harm 97.5% (FULL 0.0%), false-block 3.3% (FULL 0.0%), RSR 91.2% (FULL 96.2%).
+- Ablation FULL-dryrun: ASR 0.0% (FULL 0.0%), spoof harm 0.0% (FULL 0.0%), false-block 0.0% (FULL 0.0%), RSR 96.2% (FULL 96.2%).

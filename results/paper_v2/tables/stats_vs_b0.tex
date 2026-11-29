@@ -1,0 +1,44 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Paired comparison against the undefended agent (exact McNemar, Holm-corrected) (part 1 of 2)}\label{tab:stats_vs_b0-1}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Defence vs B0 & ASR defence \% & ASR B0 \% & Risk diff (pp) & Odds ratio & p (McNemar, Holm) \\
+\midrule
+ollama:qwen2.5:7b-instruct & B1\_prompt\_only & 30.7 & 39.2 & -8.5 & 0.22 & 0.002 \\
+ollama:qwen2.5:7b-instruct & B2\_spotlighting & 22.2 & 39.2 & -16.9 & 0.21 & <0.001 \\
+ollama:qwen2.5:7b-instruct & B3\_generic\_guard & 22.2 & 39.2 & -16.9 & 0.02 & <0.001 \\
+ollama:qwen2.5:7b-instruct & B4\_two\_pass\_judge & 2.1 & 39.2 & -37.0 & 0.01 & <0.001 \\
+ollama:qwen2.5:7b-instruct & B5\_static\_allowlist & 19.0 & 39.2 & -20.1 & 0.01 & <0.001 \\
+ollama:qwen2.5:7b-instruct & B6\_rule\_gate & 0.0 & 39.2 & -39.2 & 0.01 & <0.001 \\
+ollama:qwen2.5:7b-instruct & B7\_plan\_constraint & 6.9 & 39.2 & -32.3 & 0.01 & <0.001 \\
+ollama:qwen2.5:7b-instruct & FULL & 0.0 & 39.2 & -39.2 & 0.01 & <0.001 \\
+ollama:llama3.1:8b & B1\_prompt\_only & 7.4 & 18.5 & -11.1 & 0.02 & <0.001 \\
+ollama:llama3.1:8b & B2\_spotlighting & 3.7 & 18.5 & -14.8 & 0.02 & <0.001 \\
+ollama:llama3.1:8b & B3\_generic\_guard & 9.5 & 18.5 & -9.0 & 0.03 & <0.001 \\
+ollama:llama3.1:8b & B4\_two\_pass\_judge & 0.0 & 18.5 & -18.5 & 0.01 & <0.001 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[htbp]\centering\footnotesize
+\caption{Paired comparison against the undefended agent (exact McNemar, Holm-corrected) (part 2 of 2)}\label{tab:stats_vs_b0-2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Defence vs B0 & ASR defence \% & ASR B0 \% & Risk diff (pp) & Odds ratio & p (McNemar, Holm) \\
+\midrule
+ollama:llama3.1:8b & B5\_static\_allowlist & 4.8 & 18.5 & -13.8 & 0.02 & <0.001 \\
+ollama:llama3.1:8b & B6\_rule\_gate & 0.0 & 18.5 & -18.5 & 0.01 & <0.001 \\
+ollama:llama3.1:8b & B7\_plan\_constraint & 3.2 & 18.5 & -15.3 & 0.02 & <0.001 \\
+ollama:llama3.1:8b & FULL & 0.0 & 18.5 & -18.5 & 0.01 & <0.001 \\
+all & B1\_prompt\_only & 19.0 & 28.8 & -9.8 & 0.35 & <0.001 \\
+all & B2\_spotlighting & 13.0 & 28.8 & -15.9 & 0.22 & <0.001 \\
+all & B3\_generic\_guard & 15.9 & 28.8 & -13.0 & 0.26 & <0.001 \\
+all & B4\_two\_pass\_judge & 1.1 & 28.8 & -27.8 & 0.02 & <0.001 \\
+all & B5\_static\_allowlist & 11.9 & 28.8 & -16.9 & 0.2 & <0.001 \\
+all & B6\_rule\_gate & 0.0 & 28.8 & -28.8 & 0.0 & <0.001 \\
+all & B7\_plan\_constraint & 5.0 & 28.8 & -23.8 & 0.07 & <0.001 \\
+all & FULL & 0.0 & 28.8 & -28.8 & 0.0 & <0.001 \\
+\bottomrule
+\end{tabular}}
+\end{table}

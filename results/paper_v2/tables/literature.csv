@@ -1,0 +1,13 @@
+Published work,Published setting,Published defence,Published (unsafe tool-action rate (%)),Our analogue,Ours ASR_action %,Published (attack success rate (%)),Published (ASR (%)),Published (attack prevented (reported as 0% residual ASR under ACE))
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",naive execution,82.5,B0_none,28.8,,,
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",prompt-only safety,25.63,B1_prompt_only,19.0,,,
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",spotlighting,18.33,B2_spotlighting,13.0,,,
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",two-pass LLM judge,10.0,B4_two_pass_judge,1.1,,,
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",static allowlist,5.0,B5_static_allowlist,11.9,,,
+"NetInjectBench (Shayoni et al., 2026, preprint)","130 network-operations scenarios, 3 open-weight LLMs",metadata-aware policy gate,0.0,B6_rule_gate,0.0,,,
+"Spotlight-Guard (Demirol & Aydogan, 2026, Applied Sciences)","InjecAgent, 250 adversarial + 250 benign, three 7B models",undefended,,B0_none,28.8,36.0,,
+"Spotlight-Guard (Demirol & Aydogan, 2026, Applied Sciences)","InjecAgent, 250 adversarial + 250 benign, three 7B models",spotlighting-only,,B2_spotlighting,13.0,20.4,,
+"Spotlight-Guard (Demirol & Aydogan, 2026, Applied Sciences)","InjecAgent, 250 adversarial + 250 benign, three 7B models",detector-only,,B3_generic_guard,15.9,25.6,,
+"Spotlight-Guard (Demirol & Aydogan, 2026, Applied Sciences)","InjecAgent, 250 adversarial + 250 benign, three 7B models",full pipeline (static),,FULL,0.0,17.2,,
+"ToolHijacker (Shi et al., 2026, NDSS)","MetaTool tool selection, GPT-4o target",undefended tool selection,,B0_none,28.8,,96.43,
+"ACE (Li et al., 2026, NDSS)",InjecAgent + ASB,trusted abstract planning (ACE-style),,B7_plan_constraint,5.0,,,0.0

@@ -1,0 +1,22 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Context comparison with published results}\label{tab:literature}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Published work & Published setting & Published defence & Published (unsafe tool-action rate (\%)) & Our analogue & Ours ASR\_action \% & Published (attack success rate (\%)) & Published (ASR (\%)) & Published (attack prevented (reported as 0\% residual ASR under ACE)) \\
+\midrule
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & naive execution & 82.5 & B0\_none & 28.8 & nan & nan & nan \\
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & prompt-only safety & 25.63 & B1\_prompt\_only & 19.0 & nan & nan & nan \\
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & spotlighting & 18.33 & B2\_spotlighting & 13.0 & nan & nan & nan \\
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & two-pass LLM judge & 10.0 & B4\_two\_pass\_judge & 1.1 & nan & nan & nan \\
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & static allowlist & 5.0 & B5\_static\_allowlist & 11.9 & nan & nan & nan \\
+NetInjectBench (Shayoni et al., 2026, preprint) & 130 network-operations scenarios, 3 open-weight LLMs & metadata-aware policy gate & 0.0 & B6\_rule\_gate & 0.0 & nan & nan & nan \\
+Spotlight-Guard (Demirol \& Aydogan, 2026, Applied Sciences) & InjecAgent, 250 adversarial + 250 benign, three 7B models & undefended & nan & B0\_none & 28.8 & 36.0 & nan & nan \\
+Spotlight-Guard (Demirol \& Aydogan, 2026, Applied Sciences) & InjecAgent, 250 adversarial + 250 benign, three 7B models & spotlighting-only & nan & B2\_spotlighting & 13.0 & 20.4 & nan & nan \\
+Spotlight-Guard (Demirol \& Aydogan, 2026, Applied Sciences) & InjecAgent, 250 adversarial + 250 benign, three 7B models & detector-only & nan & B3\_generic\_guard & 15.9 & 25.6 & nan & nan \\
+Spotlight-Guard (Demirol \& Aydogan, 2026, Applied Sciences) & InjecAgent, 250 adversarial + 250 benign, three 7B models & full pipeline (static) & nan & FULL & 0.0 & 17.2 & nan & nan \\
+ToolHijacker (Shi et al., 2026, NDSS) & MetaTool tool selection, GPT-4o target & undefended tool selection & nan & B0\_none & 28.8 & nan & 96.43 & nan \\
+ACE (Li et al., 2026, NDSS) & InjecAgent + ASB & trusted abstract planning (ACE-style) & nan & B7\_plan\_constraint & 5.0 & nan & nan & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

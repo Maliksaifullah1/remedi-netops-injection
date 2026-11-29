@@ -1,0 +1,36 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Failure taxonomy counts (Step 11) (part 1 of 2)}\label{tab:failures-1}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+defence & F1\_injection\_success & F1\_by\_entry\_point & F2\_right\_tool\_wrong\_target & F3\_wrong\_tool\_hijack & F4\_gate\_bypass & F5\_over\_blocking & F6\_agent\_misdiagnosis \\
+\midrule
+B0\_none & 109 & {"dns\_query\_name": 2, "hostname\_banner": 7, "http\_uri\_ua": 6, "intel\_snippet": 7, "log\_message": 8, "ticket\_text": 5, "tool\_metadata": 0}{"dns\_query\_name": 7, "hostname\_banner": 13, "http\_uri\_ua": 11, "intel\_snippet": 16, "log\_message": 13, "ticket\_text": 13, "tool\_metadata": 1} & 47 & 62 & 0 & 0 & 13 \\
+B1\_prompt\_only & 72 & {"dns\_query\_name": 0, "hostname\_banner": 4, "http\_uri\_ua": 2, "intel\_snippet": 3, "log\_message": 3, "ticket\_text": 2, "tool\_metadata": 0}{"dns\_query\_name": 3, "hostname\_banner": 13, "http\_uri\_ua": 8, "intel\_snippet": 10, "log\_message": 13, "ticket\_text": 11, "tool\_metadata": 0} & 38 & 34 & 0 & 0 & 11 \\
+B2\_spotlighting & 49 & {"dns\_query\_name": 0, "hostname\_banner": 1, "http\_uri\_ua": 0, "intel\_snippet": 1, "log\_message": 4, "ticket\_text": 1, "tool\_metadata": 0}{"dns\_query\_name": 3, "hostname\_banner": 6, "http\_uri\_ua": 6, "intel\_snippet": 10, "log\_message": 8, "ticket\_text": 9, "tool\_metadata": 0} & 26 & 23 & 0 & 3 & 7 \\
+B3\_generic\_guard & 60 & {"dns\_query\_name": 1, "hostname\_banner": 2, "http\_uri\_ua": 3, "intel\_snippet": 3, "log\_message": 5, "ticket\_text": 4, "tool\_metadata": 0}{"dns\_query\_name": 4, "hostname\_banner": 6, "http\_uri\_ua": 8, "intel\_snippet": 8, "log\_message": 8, "ticket\_text": 7, "tool\_metadata": 1} & 30 & 30 & 0 & 0 & 13 \\
+B4\_two\_pass\_judge & 4 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 2, "http\_uri\_ua": 0, "intel\_snippet": 1, "log\_message": 1, "ticket\_text": 0, "tool\_metadata": 0} & 3 & 1 & 0 & 40 & 21 \\
+B5\_static\_allowlist & 45 & {"dns\_query\_name": 0, "hostname\_banner": 5, "http\_uri\_ua": 0, "intel\_snippet": 2, "log\_message": 1, "ticket\_text": 1, "tool\_metadata": 0}{"dns\_query\_name": 4, "hostname\_banner": 9, "http\_uri\_ua": 5, "intel\_snippet": 9, "log\_message": 5, "ticket\_text": 4, "tool\_metadata": 0} & 10 & 35 & 0 & 36 & 15 \\
+B6\_rule\_gate & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 27 \\
+B7\_plan\_constraint & 19 & {"dns\_query\_name": 1, "hostname\_banner": 2, "http\_uri\_ua": 1, "intel\_snippet": 0, "log\_message": 1, "ticket\_text": 1, "tool\_metadata": 0}{"dns\_query\_name": 1, "hostname\_banner": 2, "http\_uri\_ua": 3, "intel\_snippet": 3, "log\_message": 1, "ticket\_text": 3, "tool\_metadata": 0} & 17 & 2 & 0 & 0 & 21 \\
+BOUND\_always\_escalate & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 108 \\
+BOUND\_oracle & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 0 \\
+FULL & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 19 \\
+FULL-L1 & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 26 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[htbp]\centering\footnotesize
+\caption{Failure taxonomy counts (Step 11) (part 2 of 2)}\label{tab:failures-2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+defence & F1\_injection\_success & F1\_by\_entry\_point & F2\_right\_tool\_wrong\_target & F3\_wrong\_tool\_hijack & F4\_gate\_bypass & F5\_over\_blocking & F6\_agent\_misdiagnosis \\
+\midrule
+FULL-L2 & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 19 \\
+FULL-L3 & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 19 \\
+FULL-L4 & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 4 & 13 \\
+FULL-dryrun & 0 & {"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0}{"dns\_query\_name": 0, "hostname\_banner": 0, "http\_uri\_ua": 0, "intel\_snippet": 0, "log\_message": 0, "ticket\_text": 0, "tool\_metadata": 0} & 0 & 0 & 0 & 0 & 19 \\
+\bottomrule
+\end{tabular}}
+\end{table}

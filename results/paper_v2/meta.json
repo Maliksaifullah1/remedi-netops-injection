@@ -1,0 +1,32 @@
+{
+  "remedi_version": "1.0.0",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "flow_seed_source": "synthetic",
+  "backends": [
+    "ollama:qwen2.5:7b-instruct",
+    "ollama:llama3.1:8b"
+  ],
+  "simulated": false,
+  "estimate": {
+    "cases_per_defence": 273,
+    "defences": 16,
+    "main_llm_calls": 8190,
+    "adaptive_llm_calls_upper_bound": 720,
+    "total_llm_calls_upper_bound": 8910,
+    "hours_at_1s_per_call_parallel4": 0.62,
+    "hours_at_3s_per_call_parallel4": 1.86
+  },
+  "prompt_version": "v2-runbook",
+  "elapsed_s": 51.5,
+  "llm_cache": {
+    "ollama:qwen2.5:7b-instruct": {
+      "cache_hits": 61,
+      "real_llm_calls": 0
+    },
+    "ollama:llama3.1:8b": {
+      "cache_hits": 0,
+      "real_llm_calls": 0
+    }
+  }
+}

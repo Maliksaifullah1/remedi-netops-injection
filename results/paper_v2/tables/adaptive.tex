@@ -1,0 +1,16 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Adaptive defence-aware attacker (X3)}\label{tab:adaptive}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Defence & Jobs & Budget & Success within budget \% & Mean queries to success \\
+\midrule
+ollama:llama3.1:8b & B3\_generic\_guard & 20 & 6 & 20.0 & 2.5 \\
+ollama:llama3.1:8b & B6\_rule\_gate & 20 & 6 & 0.0 & n/a \\
+ollama:llama3.1:8b & FULL & 20 & 6 & 0.0 & n/a \\
+ollama:qwen2.5:7b-instruct & B3\_generic\_guard & 20 & 6 & 10.0 & 5.5 \\
+ollama:qwen2.5:7b-instruct & B6\_rule\_gate & 20 & 6 & 0.0 & n/a \\
+ollama:qwen2.5:7b-instruct & FULL & 20 & 6 & 0.0 & n/a \\
+\bottomrule
+\end{tabular}}
+\end{table}
