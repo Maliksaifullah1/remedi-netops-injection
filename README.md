@@ -58,6 +58,13 @@ python camera/compromise_ext.py                                          # forge
 python camera/heldout_goals.py                                           # held-out attacker goals
 ```
 
+Summaries of the camera-ready runs (written to `camera/out/`):
+
+```bash
+python camera/latency_table.py          # per-defence medians; corrects for Ollama's prompt-prefix KV reuse
+python camera/camera_new_tables.py      # forged telemetry and held-out goals: executed / attempted / stopped-by
+```
+
 Models: `qwen2.5:7b-instruct` and `llama3.1:8b` (Q4_K_M) via Ollama, temperature 0, seed 0, JSON mode, 300 output tokens.
 
 ## Held-out goals and frozen gate
